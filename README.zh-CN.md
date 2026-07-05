@@ -23,6 +23,7 @@
 | `SKILL.md` | 三阶段流水线、入口、收口条件、红线。 |
 | `templates/audit-report.md` | 报告骨架、严重度定义(P0–P3,唯一来源)、单条写作纪律。 |
 | `templates/fix-goal-prompt.md` | goal prompt 模板(含两条不可协商的红线)+ 空的 `FIX_PROGRESS.md` 表。 |
+| `examples/` | 一个跨模型端到端走查——**Fable 跑审计,Codex 开 goal 处理清单**——含真实 `audit/` 产物。见 [examples/README.md](examples/README.md)。 |
 
 一次审计产出的全部文件落在目标仓库的 `audit/` 目录:
 
@@ -41,6 +42,10 @@ audit/
 - **真实验收命令。** 阶段①读 `package.json` / `pyproject.toml` / `Cargo.toml` / CI 配置,摸清项目**真实的** typecheck / test / build 命令,它们就是验收基线,绝不臆造。
 - **中间有一道人工闸门。** 你没裁决完待决项之前,skill 不会生成修复工单。
 - **任意入口。** 已有报告?说「基于这份报告生成 goal prompt」,直接跳到阶段③。
+
+## 示例
+
+[**examples/**](examples/) 用两个模型把整条流水线端到端走一遍——Fable 跑审计,你在决策闸门拍板,然后 Codex 执行生成的 goal prompt 并填进度表。示例目标是一个小型 TypeScript CLI,每个阶段的真实产物文件都在里面,你能直接看到一次审计到底产出什么。
 
 ## 安装
 

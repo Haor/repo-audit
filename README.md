@@ -23,6 +23,7 @@ Prompts like *"deeply scan this repo, find every performance / security / style 
 | `SKILL.md` | The three-stage pipeline, entry points, closing criteria, and red lines. |
 | `templates/audit-report.md` | Report skeleton, severity definitions (P0–P3, single source of truth), and the finding-writing discipline. |
 | `templates/fix-goal-prompt.md` | The goal-prompt template (with the two non-negotiable red lines) plus the empty `FIX_PROGRESS.md` table. |
+| `examples/` | A full cross-model walkthrough — **Fable audits, Codex fixes** — with real `audit/` artifacts. See [examples/README.md](examples/README.md). |
 
 Everything an audit run produces lands in the target repo's `audit/` directory:
 
@@ -41,6 +42,10 @@ audit/
 - **Real acceptance commands.** Stage ① reads `package.json` / `pyproject.toml` / `Cargo.toml` / CI config to learn the project's *actual* typecheck / test / build commands. Those become the acceptance baseline — never invented.
 - **A human gate in the middle.** The skill won't generate a fix order until you've ruled on the open decisions.
 - **Any entry point.** Already have a report? Say "generate the goal prompt from this report" and it jumps straight to stage ③.
+
+## Example
+
+[**examples/**](examples/) walks the whole pipeline end-to-end across two models — Fable runs the audit, you rule on the decision gate, then Codex executes the generated goal prompt and fills in the progress table. The illustrative target is a small TypeScript CLI; every stage's real output file is included so you can see exactly what an audit run produces.
 
 ## Installation
 

@@ -1,5 +1,7 @@
 # repo-audit
 
+[![skills.sh](https://skills.sh/b/Haor/repo-audit)](https://skills.sh/Haor/repo-audit)
+
 一个把「审计代码库 → 拍板决策 → 交接修复」三阶段流程 SOP 化的 skill。它把一句含糊的「找出所有问题」prompt,变成一份结构化审计报告、一份只有人能拍板的决策记录,以及一份可直接交给另一个修复 agent 执行的 goal prompt——那个 agent 不需要看到你原来的会话,就能开工。
 
 [English](README.md) | 简体中文

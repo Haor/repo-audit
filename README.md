@@ -1,5 +1,7 @@
 # repo-audit
 
+[![skills.sh](https://skills.sh/b/Haor/repo-audit)](https://skills.sh/Haor/repo-audit)
+
 A three-stage SOP skill for auditing a codebase and handing the fixes off to another agent — **audit → decide → fix-handoff**. It turns a fuzzy "find all the problems" prompt into a structured audit report, a decision log for the calls only a human can make, and a ready-to-run goal prompt that a separate fixing agent can execute without ever seeing your original session.
 
 English | [简体中文](README.zh-CN.md)
